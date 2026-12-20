@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+  <meta name="theme-color" content="#101827">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <meta name="description"
+        content="CORTEX — Understand the science of life.">
+
+  <title>CORTEX — Biology Companion</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CORTEX home">
+      <span class="brand-icon">C</span>
+      <span>CORTEX</span>
+    </a>
+
+    <div class="top-actions">
+      <button class="control-btn" id="languageBtn"
+              aria-label="Change language">EN</button>
+
+      <button class="control-btn theme-btn" id="themeBtn"
+              aria-label="Change theme">☾</button>
+    </div>
+  </header>
+
+  <main id="home">
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="eyebrow">
+          BIOLOGY KNOWLEDGE SYSTEM
+        </span>
+
+        <h1 data-i18n="welcome">Explore the science of life.</h1>
+
+        <p data-i18n="heroText">
+          Discover, understand and remember biology.
+        </p>
+      </div>
+
+      <div class="hero-symbol" aria-hidden="true">🧠</div>
+    </section>
+
+    <section class="search-section">
+      <label class="search-box">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput"
+               type="search"
+               data-i18n-placeholder="search"
+               placeholder="Search biology..."
+               autocomplete="off">
+      </label>
+    </section>
+
+    <section class="discovery">
+      <div class="discovery-icon">✦</div>
+
+      <div>
+        <span class="discovery-label" data-i18n="daily">
+          DAILY DISCOVERY
+        </span>
+
+        <p data-i18n="fact">
+          The human body contains approximately 37 trillion cells.
+        </p>
+      </div>
+    </section>
+
+    <section class="modules-section" id="modules">
+
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow" data-i18n="study">
+            YOUR LEARNING SPACE
+          </span>
+          <h2 data-i18n="modulesTitle">Explore biology</h2>
+        </div>
+
+        <span class="module-count">08</span>
+      </div>
+
+      <div class="module-grid" id="moduleGrid">
+
+        <article class="module-card" data-search="dictionary sözlük словарь">
+          <span class="module-icon blue">▤</span>
+          <h3 data-i18n="dictionary">Dictionary</h3>
+          <p data-i18n="dictionaryText">Terms and definitions</p>
+        </article>
+
+        <article class="module-card" data-search="genetics генетика genetika">
+          <span class="module-icon purple">🧬</span>
+          <h3 data-i18n="genetics">Genetics</h3>
+          <p data-i18n="geneticsText">Genes and heredity</p>
+        </article>
+
+        <article class="module-card" data-search="human biology анатомия adam">
+          <span class="module-icon cyan">♙</span>
+          <h3 data-i18n="human">Human Biology</h3>
+          <p data-i18n="humanText">Systems and organs</p>
+        </article>
+
+        <article class="module-card" data-search="botany ботаника botanika">
+          <span class="module-icon green">❋</span>
+          <h3 data-i18n="botany">Botany</h3>
+          <p data-i18n="botanyText">Plants and life</p>
+        </article>
+
+        <article class="module-card" data-search="zoology зоология zoologiýa">
+          <span class="module-icon orange">♧</span>
+          <h3 data-i18n="zoology">Zoology</h3>
+          <p data-i18n="zoologyText">Animal kingdom</p>
+        </article>
+
+        <article class="module-card" data-search="microbiology микробиология mikrobiologiýa">
+          <span class="module-icon pink">✣</span>
+          <h3 data-i18n="micro">Microbiology</h3>
+          <p data-i18n="microText">The microscopic world</p>
+        </article>
+
+        <article class="module-card" data-search="biochemistry биохимия biohimiýa">
+          <span class="module-icon yellow">⚗</span>
+          <h3 data-i18n="biochemistry">Biochemistry</h3>
+          <p data-i18n="biochemistryText">Molecules and reactions</p>
+        </article>
+
+        <article class="module-card" data-search="quiz тесты synag">
+          <span class="module-icon blue">✓</span>
+          <h3 data-i18n="quiz">BioQuiz</h3>
+          <p data-i18n="quizText">Test your knowledge</p>
+        </article>
+
+      </div>
+
+      <p class="empty-message" id="emptyMessage" hidden
+         data-i18n="noResults">
+        No matching modules found.
+      </p>
+
+    </section>
+
+    <section class="progress-section" id="progress">
+      <span class="eyebrow" data-i18n="progressLabel">
+        YOUR JOURNEY
+      </span>
+      <h2 data-i18n="progressTitle">Learning progress</h2>
+      <p data-i18n="progressText">
+        Your learning statistics will appear here.
+      </p>
+    </section>
+
+    <section class="settings-section" id="settings">
+      <span class="eyebrow" data-i18n="preferences">
+        PREFERENCES
+      </span>
+      <h2 data-i18n="settingsTitle">Settings</h2>
+      <p data-i18n="settingsText">
+        Choose your preferred language and appearance
+        using the controls above.
+      </p>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav" aria-label="Main navigation">
+
+    <a class="nav-item active" href="#home">
+      <span>⌂</span>
+      <small data-i18n="navHome">Home</small>
+    </a>
+
+    <a class="nav-item" href="#modules">
+      <span>▤</span>
+      <small data-i18n="navLibrary">Library</small>
+    </a>
+
+    <a class="nav-item" href="#progress">
+      <span>▥</span>
+      <small data-i18n="navProgress">Progress</small>
+    </a>
+
+    <a class="nav-item" href="#settings">
+      <span>⚙</span>
+      <small data-i18n="navSettings">Settings</small>
+    </a>
+
+  </nav>
+
+
+  <script src="app.js"></script>
+  <script src="pages.js"></script>
+  <script src="dictionary.js"></script>
+  <script src="terms8.js"></script>
+  <script src="pwa.js"></script>
+</body>
+</html>
